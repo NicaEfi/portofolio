@@ -13,11 +13,14 @@ import {
   SiGit,
   SiPython,
   SiDjango,
+  SiFastapi,
   SiNodedotjs,
   SiPostgresql,
   SiDocker,
   SiStrapi,
   SiGithubactions,
+  SiJest,
+  SiSwagger,
 } from 'react-icons/si'
 import { useScrollReveal } from '../hooks/useScrollReveal'
 
@@ -48,12 +51,20 @@ const SKILL_GROUPS = [
     category: 'Backend & DevOps',
     skills: [
       { name: 'Python',         Icon: SiPython,        color: '#3776AB' },
+      { name: 'FastAPI',        Icon: SiFastapi,       color: '#009688' },
       { name: 'Django',         Icon: SiDjango,        color: '#0C4B33' },
       { name: 'Node.js',        Icon: SiNodedotjs,     color: '#339933' },
       { name: 'PostgreSQL',     Icon: SiPostgresql,    color: '#4169E1' },
       { name: 'Docker',         Icon: SiDocker,        color: '#2496ED' },
-      { name: 'Strapi',         Icon: SiStrapi,        color: '#4945FF' },
       { name: 'GitHub Actions', Icon: SiGithubactions, color: '#2088FF' },
+    ],
+  },
+  {
+    category: 'Testing & APIs',
+    skills: [
+      { name: 'Jest',    Icon: SiJest,    color: '#C21325' },
+      { name: 'Swagger', Icon: SiSwagger, color: '#85EA2D' },
+      { name: 'Strapi',  Icon: SiStrapi,  color: '#4945FF' },
     ],
   },
 ]

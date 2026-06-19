@@ -5,8 +5,8 @@ import { ScrollTrigger } from 'gsap/ScrollTrigger'
 gsap.registerPlugin(ScrollTrigger)
 
 const BIO = [
-  "Frontend Software Engineer at Viva Credit IFN SA, working across the full product cycle — from Figma to CI/CD. Part of a team whose work reached the 2026 Effie Awards România finalist stage.",
-  "Meticulous, creative, and good with people. My background in painting and photography shapes how I think about interfaces — the details that make a product feel polished are the ones I notice first.",
+  "Software Engineer at Viva Credit IFN SA, working end-to-end across the product cycle — Python backends, REST APIs, React/Next.js interfaces, and GitHub Actions CI/CD pipelines. Part of a team whose work reached the 2026 Effie Awards România finalist stage.",
+  "Meticulous, creative, and good with people. I'm equally comfortable designing a Python microservice or building a pixel-perfect UI — I care about the full picture, from database to user interaction.",
 ]
 
 const FACTS = [
