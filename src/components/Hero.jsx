@@ -192,7 +192,7 @@ export default function Hero() {
             </p>
 
             <p className="hero-tagline text-neutral-400 text-base md:text-lg max-w-lg leading-relaxed mb-10">
-              From Figma design to CI/CD deployment — I build production-ready React interfaces that ship.
+              From Spring Boot APIs to Angular interfaces — I build full stack applications end-to-end and ship them to production.
             </p>
 
             <div className="hero-cta flex flex-wrap gap-4">
